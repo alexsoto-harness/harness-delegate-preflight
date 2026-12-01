@@ -31,6 +31,10 @@ echo "c58d8dd7ade26c02dee3cd4a23d30fd2d1148bca403ece4abb03b564063cd26a  harness-
 
 The script and its checksum are also on the [v1.0.1 release](https://github.com/scarolan/harness-delegate-preflight/releases/tag/v1.0.1).
 
+> **Also installing the Harness GitOps agent?** A second script, `harness-gitops-agent-preflight.sh`,
+> checks the cluster and network for the GitOps agent and its Argo CD. See
+> [docs/gitops-agent.md](docs/gitops-agent.md).
+
 ## What it checks
 
 | Section | Checks |
